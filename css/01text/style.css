@@ -1,0 +1,10 @@
+ h1{
+            color:blue;
+            background-color: beige;
+            text-align: center;
+            font:bolder;
+            
+        }
+        p{
+            color:rgba(255, 0, 0, 0.8);
+        }
